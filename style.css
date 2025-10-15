@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #131720;
+    line-height: 1.6;
+    padding: 20px;
+}
+h3{
+    color: white;
+}
+
+.topnav{
+    overflow: hidden;
+    background-color: #131720;
+    padding: 10px;
+
+}
+.topnav a{
+    float: left;
+    color: #f2f2f2;
+    display: block;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.topnav .search-container{
+    float: right;
+}
+
+form{
+    background-color: #151f30;
+    width: 300px;
+    height: 43px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+}
+
+input{
+    all: unset;
+    font: 15px Arial, sans-serif;
+    color: #ffffff;
+    height: 100%;
+    width: 100%;
+    padding: 6px 9px;
+}
+
+button.search {
+    all: unset;
+    background-color: #1c324f;
+    font: 15px Arial, sans-serif;
+    height: 100%;
+    width: 80px;
+    border-radius: 0 11px 11px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.thumbnail {
+    width: 300px;
+    height: 350px;
+    border-radius: 19px;
+}
+
+.column{
+    float: left;
+    width: 25%;
+    padding: 10px;
+}
+
+.card {
+    width: fit-content;
+    height:fit-content ;
+    border-radius: 19px;
+    padding: 15px;
+    text-align: center;
+    background-color: #151f30;
+}
